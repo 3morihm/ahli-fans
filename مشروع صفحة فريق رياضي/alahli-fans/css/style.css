@@ -1,0 +1,428 @@
+/* =========================================
+   موقع جماهير النادي الأهلي - ملف التنسيق الرئيسي
+   External CSS used by all pages
+   Colors: Al-Ahli green and white
+   The site is in Arabic, so direction is right-to-left (rtl)
+   ========================================= */
+
+/* ---------- Basic page settings ---------- */
+body {
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+    background-color: #eef3f0;
+    color: #1d2b24;
+    line-height: 1.8;
+}
+
+h1, h2, h3 {
+    color: #00452a;
+}
+
+/* green line beside every main title */
+h2 {
+    border-right: 6px solid #00a651;
+    padding-right: 12px;
+}
+
+a {
+    color: #00753f;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #00a651;
+    text-decoration: underline;
+}
+
+/* ---------- Header ---------- */
+.header {
+    background: linear-gradient(135deg, #002b1a, #00753f);
+    color: white;
+    padding: 20px 40px;
+    overflow: hidden;            /* clears the floated logo */
+}
+
+.header img {
+    float: right;
+    width: 85px;
+    height: 85px;
+    margin-left: 18px;
+    background-color: white;
+    border-radius: 50%;
+    padding: 5px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    object-fit: contain;
+}
+
+.header h1 {
+    color: white;
+    margin: 12px 0 0 0;
+    font-size: 32px;
+}
+
+.header p {
+    margin: 0;
+    color: #b8f5cf;
+}
+
+/* ---------- Navigation menu (stays at the top when scrolling) ---------- */
+.nav {
+    background-color: white;
+    text-align: center;
+    padding: 8px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav a {
+    display: inline-block;
+    color: #00452a;
+    padding: 8px 14px;
+    margin: 2px;
+    font-size: 14px;
+    border-radius: 20px;
+    transition: background-color 0.3s;
+}
+
+.nav a:hover {
+    background-color: #e3f6ea;
+    text-decoration: none;
+}
+
+/* the link of the current page */
+.nav a.active {
+    background-color: #00753f;
+    color: white;
+}
+
+/* ---------- News bar (marquee) ---------- */
+.newsbar {
+    background-color: #002b1a;
+    color: white;
+    padding: 8px;
+}
+
+/* ---------- Main content area ---------- */
+.content {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: white;
+    padding: 25px 40px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ---------- Footer ---------- */
+.footer {
+    background-color: #002b1a;
+    color: #cfe9da;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+.footer a {
+    color: white;
+}
+
+/* ---------- Tables ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0 25px 0;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+caption {
+    font-weight: bold;
+    font-size: 18px;
+    padding: 10px;
+    color: #00452a;
+}
+
+th {
+    background-color: #00753f;
+    color: white;
+    padding: 12px;
+}
+
+td {
+    border-bottom: 1px solid #e2ebe6;
+    padding: 10px;
+    text-align: center;
+}
+
+tr:nth-child(even) {
+    background-color: #f3faf6;
+}
+
+tr:hover {
+    background-color: #dff5e8;
+}
+
+/* ---------- Cards (boxes) ---------- */
+.box {
+    display: inline-block;
+    vertical-align: top;
+    width: 30%;
+    min-width: 220px;
+    margin: 12px 1%;
+    padding: 20px;
+    border-top: 5px solid #00a651;
+    border-radius: 14px;
+    background-color: white;
+    text-align: center;
+    box-sizing: border-box;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.box:hover {
+    transform: translateY(-8px);     /* CSS animation on hover */
+    box-shadow: 0 10px 24px rgba(0, 117, 63, 0.25);
+}
+
+.box img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 4px solid #00a651;
+    object-fit: cover;
+}
+
+/* ---------- Gallery ---------- */
+.gallery img {
+    width: 30%;
+    min-width: 200px;
+    margin: 1%;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: transform 0.4s;
+}
+
+.gallery img:hover {
+    transform: scale(1.06);
+}
+
+/* ---------- Forms ---------- */
+form {
+    max-width: 650px;
+}
+
+fieldset {
+    border: 1px solid #cfe3d8;
+    border-radius: 14px;
+    margin-bottom: 18px;
+    padding: 18px;
+    background-color: #fafdfb;
+}
+
+legend {
+    font-weight: bold;
+    color: white;
+    background-color: #00753f;
+    padding: 4px 14px;
+    border-radius: 20px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=tel],
+input[type=date],
+input[type=number],
+select,
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b9cfc3;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+}
+
+/* green border when the user clicks inside a field */
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #00a651;
+    box-shadow: 0 0 0 3px rgba(0, 166, 81, 0.2);
+}
+
+.inline-label {
+    display: inline;
+    font-weight: normal;
+    margin-left: 15px;
+}
+
+.btn {
+    background: linear-gradient(135deg, #00753f, #00a651);
+    color: white;
+    border: none;
+    padding: 11px 30px;
+    margin-top: 15px;
+    margin-left: 10px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn-reset {
+    background: #8a9a92;
+}
+
+.error {
+    color: #d62828;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* ---------- Live score board ---------- */
+.scoreboard {
+    background: linear-gradient(135deg, #002b1a, #00753f);
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 16px;
+    margin: 15px 0;
+}
+
+.scoreboard h3 {
+    color: white;
+}
+
+.scoreboard .score {
+    font-size: 56px;
+    font-weight: bold;
+    color: white;
+}
+
+.live {
+    background-color: #e63946;
+    color: white;
+    padding: 3px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    animation: blink 1s infinite;     /* CSS keyframe animation */
+}
+
+@keyframes blink {
+    0%   { opacity: 1; }
+    50%  { opacity: 0.3; }
+    100% { opacity: 1; }
+}
+
+/* ---------- Home page banner ---------- */
+.banner {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(180deg, #e3f6ea, white);
+    border-radius: 16px;
+}
+
+.banner img {
+    width: 100%;
+    max-width: 800px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+/* bouncing ball animation */
+.ball {
+    display: inline-block;
+    font-size: 36px;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    from { transform: translateY(0); }
+    to   { transform: translateY(-15px); }
+}
+
+/* fade-in animation for headings */
+.fade-in {
+    animation: fadeIn 1.5s;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ---------- News articles ---------- */
+.article {
+    border-right: 5px solid #00a651;
+    border-radius: 12px;
+    padding: 10px 20px;
+    margin-bottom: 22px;
+    background-color: #f6fbf8;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.article img {
+    float: left;
+    width: 200px;
+    margin-right: 15px;
+    border-radius: 10px;
+}
+
+.clear {
+    clear: both;
+}
+
+.win  { color: #00a651; font-weight: bold; }
+.loss { color: #d62828; font-weight: bold; }
+.draw { color: #d28b00; font-weight: bold; }
+
+/* ---------- Responsive (small screens) ---------- */
+@media (max-width: 700px) {
+    .header {
+        padding: 15px;
+        text-align: center;
+    }
+    .header img {
+        float: none;
+        margin: 0 auto;
+        display: block;
+    }
+    .header h1 {
+        font-size: 22px;
+    }
+    .content {
+        width: 95%;
+        padding: 15px;
+    }
+    .box {
+        width: 100%;
+        margin: 10px 0;
+    }
+    .gallery img {
+        width: 100%;
+        margin: 5px 0;
+    }
+    .article img {
+        float: none;
+        width: 100%;
+        margin: 0;
+    }
+}

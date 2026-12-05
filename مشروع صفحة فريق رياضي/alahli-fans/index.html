@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الرئيسية - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html">المباريات</a>
+        <a href="scores.html">النتائج المباشرة</a>
+        <a href="standings.html">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html">سجّل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="contact.html">اتصل بنا</a>
+    </div>
+
+    <!-- شريط الأخبار المتحرك -->
+    <div class="newsbar">
+        <marquee direction="right" scrollamount="5">
+            المباراة القادمة: ديربي جدة - الأهلي ضد الاتحاد &nbsp;|&nbsp; الأهلي بطل دوري أبطال آسيا للنخبة 2025 &nbsp;|&nbsp; باب تسجيل رابطة المشجعين مفتوح الآن!
+        </marquee>
+    </div>
+
+    <!-- المحتوى الرئيسي -->
+    <div class="content">
+
+        <h2 class="fade-in">مرحباً بك في صفحة جماهير النادي الأهلي <span class="ball">&#9917;</span></h2>
+
+        <div class="banner">
+            <img src="images/stadium.svg" alt="ملعب الجوهرة المشعة">
+            <p><i>مدينة الملك عبدالله الرياضية (الجوهرة المشعة) - جدة</i></p>
+            <input type="button" class="btn" value="اضغط هنا للترحيب!" onclick="welcomeFan()">
+        </div>
+
+        <h2>نبذة عن النادي</h2>
+        <p>
+            <b>النادي الأهلي السعودي</b> من أعرق الأندية في المملكة، تأسس في مدينة <b>جدة</b> عام <b>1937</b>.
+            يلعب في <i>الدوري السعودي للمحترفين</i> بلونيه <b>الأخضر والأبيض</b>، ويُلقّب بـ <b>"قلعة الكؤوس"</b>.
+            في هذا الموقع تجد <u>قائمة اللاعبين</u> و<u>جدول المباريات</u> و<u>النتائج المباشرة</u>
+            والأخبار والصور والفيديو، وتقدر <mark>تسجّل في رابطة المشجعين</mark>.
+        </p>
+
+        <h2>روابط سريعة</h2>
+        <div class="box">
+            <h3>قائمة اللاعبين</h3>
+            <p>تعرّف على نجوم الأهلي.</p>
+            <a href="roster.html">عرض اللاعبين &laquo;</a>
+        </div>
+        <div class="box">
+            <h3>جدول المباريات</h3>
+            <p>مواعيد مباريات الأهلي القادمة.</p>
+            <a href="schedule.html">عرض الجدول &laquo;</a>
+        </div>
+        <div class="box">
+            <h3>النتائج المباشرة</h3>
+            <p>تابع ديربي جدة دقيقة بدقيقة.</p>
+            <a href="scores.html">شاهد مباشر &laquo;</a>
+        </div>
+
+        <h2>لماذا تنضم لرابطة المشجعين؟</h2>
+        <ul>
+            <li>متابعة أخبار الفريق أولاً بأول</li>
+            <li>التنسيق لحضور المباريات مع الجماهير</li>
+            <li>المشاركة في التيفو والهتافات</li>
+            <li>نشرة شهرية على البريد الإلكتروني</li>
+        </ul>
+        <p><a href="register.html">سجّل الآن كمشجع &laquo;</a></p>
+
+        <h2>روابط خارجية</h2>
+        <p>
+            <a href="https://www.fifa.com" target="_blank">الفيفا FIFA</a> |
+            <a href="https://www.the-afc.com" target="_blank">الاتحاد الآسيوي AFC</a> |
+            <a href="https://www.saff.com.sa" target="_blank">الاتحاد السعودي لكرة القدم</a>
+        </p>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>جدول المباريات - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html" class="active">المباريات</a>
+        <a href="scores.html">النتائج المباشرة</a>
+        <a href="standings.html">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html">سجّل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="contact.html">اتصل بنا</a>
+    </div>
+
+    <div class="content">
+        <h2 class="fade-in">جدول مباريات الأهلي</h2>
+
+        <div class="scoreboard">
+            <p>المباراة القادمة: <b>الأهلي ضد الاتحاد (ديربي جدة)</b> - 20 ديسمبر 2026، الساعة 8:00 مساءً</p>
+            <p>باقي على البداية: <span id="countdown" style="color:#b8f5cf; font-weight:bold;">...</span></p>
+        </div>
+
+        <h2>المباريات القادمة</h2>
+        <table>
+            <caption>مباريات الأهلي القادمة (مواعيد تجريبية)</caption>
+            <tr>
+                <th>التاريخ</th><th>الوقت</th><th>صاحب الأرض</th><th>الضيف</th><th>المدينة</th><th>البطولة</th>
+            </tr>
+            <tr><td>20 ديسمبر 2026</td><td>8:00 م</td><td>الأهلي</td><td>الاتحاد</td><td>جدة</td><td>الدوري</td></tr>
+            <tr><td>27 ديسمبر 2026</td><td>7:30 م</td><td>الهلال</td><td>الأهلي</td><td>الرياض</td><td>الدوري</td></tr>
+            <tr><td>03 يناير 2027</td><td>9:00 م</td><td>الأهلي</td><td>الشباب</td><td>جدة</td><td>كأس الملك</td></tr>
+            <tr><td>10 يناير 2027</td><td>8:00 م</td><td>الاتفاق</td><td>الأهلي</td><td>الدمام</td><td>الدوري</td></tr>
+            <tr><td>17 يناير 2027</td><td>8:30 م</td><td>الأهلي</td><td>النصر</td><td>جدة</td><td>الدوري</td></tr>
+        </table>
+
+        <h2>آخر النتائج</h2>
+        <table>
+            <caption>آخر 4 مباريات (نتائج تجريبية)</caption>
+            <tr><th>التاريخ</th><th>المباراة</th><th>النتيجة</th><th>الحالة</th></tr>
+            <tr><td>29 نوفمبر 2026</td><td>الأهلي ضد القادسية</td><td>3 - 1</td><td class="win">فوز</td></tr>
+            <tr><td>22 نوفمبر 2026</td><td>التعاون ضد الأهلي</td><td>1 - 1</td><td class="draw">تعادل</td></tr>
+            <tr><td>15 نوفمبر 2026</td><td>الأهلي ضد الفتح</td><td>2 - 0</td><td class="win">فوز</td></tr>
+            <tr><td>08 نوفمبر 2026</td><td>النصر ضد الأهلي</td><td>2 - 1</td><td class="loss">خسارة</td></tr>
+        </table>
+
+        <h2>نصائح للجماهير يوم المباراة</h2>
+        <ul>
+            <li>احجز تذكرتك مبكراً من القنوات الرسمية.</li>
+            <li>احضر للملعب قبل المباراة بوقت كافٍ.</li>
+            <li>البس الأخضر والأبيض!</li>
+        </ul>
+
+        <script type="text/javascript">
+            // تحديث العد التنازلي كل ثانية
+            showCountdown();
+            setInterval(showCountdown, 1000);
+        </script>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>

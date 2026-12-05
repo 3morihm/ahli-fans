@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ترتيب الدوري - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html">المباريات</a>
+        <a href="scores.html">النتائج المباشرة</a>
+        <a href="standings.html" class="active">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html">سجّل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="contact.html">اتصل بنا</a>
+    </div>
+
+    <div class="content">
+        <h2 class="fade-in">الدوري السعودي للمحترفين - جدول الترتيب</h2>
+        <p>
+            هذا الجدول يتم إنشاؤه بـ <b>الجافاسكربت</b> عن طريق قراءة بيانات <b>XML</b>
+            (نفس البيانات محفوظة أيضاً في الملف <a href="xml/standings.xml" target="_blank">xml/standings.xml</a>).
+            النقاط تُحسب تلقائياً: <code>النقاط = الفوز × 3 + التعادل</code>.
+        </p>
+
+        <table>
+            <caption>الترتيب بعد الجولة 13 (بيانات تجريبية)</caption>
+            <thead>
+                <tr>
+                    <th>المركز</th><th>الفريق</th><th>لعب</th><th>فاز</th><th>تعادل</th><th>خسر</th><th>النقاط</th>
+                </tr>
+            </thead>
+            <tbody id="standingsBody">
+                <!-- الصفوف تضاف بواسطة الجافاسكربت -->
+            </tbody>
+        </table>
+
+        <h3>دليل الجدول</h3>
+        <ul>
+            <li><b>لعب</b> = عدد المباريات</li>
+            <li><b>فاز</b> = عدد الانتصارات</li>
+            <li><b>تعادل</b> = عدد التعادلات</li>
+            <li><b>خسر</b> = عدد الهزائم</li>
+            <li><b>النقاط</b> = مجموع النقاط</li>
+        </ul>
+
+        <!-- بيانات XML مضمّنة (نفس فكرة الدرس 12 في دليل المعمل) -->
+        <script id="xmlData" type="text/xml">
+            <league>
+                <team><name>الهلال</name><played>13</played><won>10</won><drawn>2</drawn><lost>1</lost></team>
+                <team><name>الأهلي</name><played>13</played><won>9</won><drawn>3</drawn><lost>1</lost></team>
+                <team><name>النصر</name><played>13</played><won>9</won><drawn>1</drawn><lost>3</lost></team>
+                <team><name>الاتحاد</name><played>13</played><won>8</won><drawn>3</drawn><lost>2</lost></team>
+                <team><name>القادسية</name><played>13</played><won>7</won><drawn>3</drawn><lost>3</lost></team>
+                <team><name>الشباب</name><played>13</played><won>5</won><drawn>4</drawn><lost>4</lost></team>
+                <team><name>التعاون</name><played>13</played><won>5</won><drawn>3</drawn><lost>5</lost></team>
+                <team><name>الاتفاق</name><played>13</played><won>4</won><drawn>4</drawn><lost>5</lost></team>
+                <team><name>الفتح</name><played>13</played><won>3</won><drawn>3</drawn><lost>7</lost></team>
+                <team><name>الخليج</name><played>13</played><won>2</won><drawn>2</drawn><lost>9</lost></team>
+            </league>
+        </script>
+
+        <script type="text/javascript">
+            loadStandings();
+        </script>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>

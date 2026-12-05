@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل المشجعين - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html">المباريات</a>
+        <a href="scores.html">النتائج المباشرة</a>
+        <a href="standings.html">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html" class="active">سجّل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="contact.html">اتصل بنا</a>
+    </div>
+
+    <div class="content">
+        <h2 class="fade-in">نموذج تسجيل المشجعين</h2>
+        <p>انضم إلى <b>رابطة مشجعي الأهلي</b> الرسمية! الحقول التي عليها <span class="error">*</span> إلزامية.</p>
+
+        <form name="regForm" action="index.html" method="post" onsubmit="return validateRegister()">
+
+            <fieldset>
+                <legend>البيانات الشخصية</legend>
+
+                <label for="fullname">الاسم الكامل <span class="error">*</span></label>
+                <input type="text" id="fullname" name="fullname" placeholder="مثال: أحمد علي" maxlength="40" required>
+
+                <label for="email">البريد الإلكتروني <span class="error">*</span></label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+
+                <label for="phone">رقم الجوال <span class="error">*</span></label>
+                <input type="tel" id="phone" name="phone" placeholder="05XXXXXXXX" pattern="05[0-9]{8}" maxlength="10" required>
+
+                <label for="age">العمر <span class="error">*</span></label>
+                <input type="number" id="age" name="age" min="10" max="90" required>
+
+                <label>الجنس</label>
+                <input type="radio" id="male" name="gender" value="male" checked>
+                <label for="male" class="inline-label">ذكر</label>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female" class="inline-label">أنثى</label>
+
+                <label for="city">المدينة <span class="error">*</span></label>
+                <select id="city" name="city" required>
+                    <option value="">-- اختر مدينتك --</option>
+                    <option value="jeddah">جدة</option>
+                    <option value="makkah">مكة المكرمة</option>
+                    <option value="jazan">جازان</option>
+                    <option value="riyadh">الرياض</option>
+                    <option value="dammam">الدمام</option>
+                    <option value="other">أخرى</option>
+                </select>
+            </fieldset>
+
+            <fieldset>
+                <legend>العضوية</legend>
+
+                <label>نوع العضوية <span class="error">*</span></label>
+                <input type="radio" id="silver" name="membership" value="silver">
+                <label for="silver" class="inline-label">فضية (مجاناً)</label>
+                <input type="radio" id="gold" name="membership" value="gold">
+                <label for="gold" class="inline-label">ذهبية</label>
+                <input type="radio" id="vip" name="membership" value="vip">
+                <label for="vip" class="inline-label">كبار المشجعين</label>
+
+                <label>لاعبك المفضل</label>
+                <select name="favplayer">
+                    <option>رياض محرز</option>
+                    <option>إدوارد ميندي</option>
+                    <option>إيفان توني</option>
+                    <option>فرانك كيسيه</option>
+                </select>
+
+                <label>أنا مهتم بـ:</label>
+                <input type="checkbox" id="tickets" name="interest" value="tickets">
+                <label for="tickets" class="inline-label">تذاكر المباريات</label>
+                <input type="checkbox" id="newsletter" name="interest" value="newsletter">
+                <label for="newsletter" class="inline-label">النشرة البريدية</label>
+                <input type="checkbox" id="events" name="interest" value="events">
+                <label for="events" class="inline-label">فعاليات الجماهير</label>
+                <input type="checkbox" id="shop" name="interest" value="shop">
+                <label for="shop" class="inline-label">متجر النادي</label>
+
+                <label for="why">لماذا تشجع الأهلي؟</label>
+                <textarea id="why" name="why" rows="4" maxlength="300" placeholder="اكتب بضع كلمات..."></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>الحساب</legend>
+
+                <label for="regPassword">كلمة المرور (6 خانات على الأقل) <span class="error">*</span></label>
+                <input type="password" id="regPassword" name="password" minlength="6" required>
+
+                <label for="confirmPassword">تأكيد كلمة المرور <span class="error">*</span></label>
+                <input type="password" id="confirmPassword" name="confirm" minlength="6" required>
+
+                <br>
+                <input type="checkbox" id="terms" name="terms">
+                <label for="terms" class="inline-label">أوافق على شروط الرابطة <span class="error">*</span></label>
+            </fieldset>
+
+            <p id="regError" class="error"></p>
+
+            <input type="submit" class="btn" value="تسجيل">
+            <input type="reset" class="btn btn-reset" value="مسح">
+        </form>
+
+        <p>عندك حساب؟ <a href="login.html">سجّل دخولك من هنا</a></p>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>

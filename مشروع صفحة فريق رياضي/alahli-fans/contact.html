@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اتصل بنا - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html">المباريات</a>
+        <a href="scores.html">النتائج المباشرة</a>
+        <a href="standings.html">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html">سجّل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="contact.html" class="active">اتصل بنا</a>
+    </div>
+
+    <div class="content">
+        <h2 class="fade-in">اتصل بنا</h2>
+
+        <h3>بيانات التواصل مع فريق الموقع</h3>
+        <p>هذا موقع جماهيري (مشروع جامعي)، ولا يمثل النادي رسمياً.</p>
+        <address>
+            <b>فريق موقع جماهير الأهلي</b><br>
+            قسم علوم الحاسب - جامعة جازان<br>
+            جازان، المملكة العربية السعودية<br>
+            البريد: <a href="mailto:fans@alahli-fans.example">fans@alahli-fans.example</a>
+        </address>
+
+        <table>
+            <caption>أوقات الرد على الرسائل</caption>
+            <tr><th>اليوم</th><th>الوقت</th></tr>
+            <tr><td>الأحد - الخميس</td><td>9:00 ص - 5:00 م</td></tr>
+            <tr><td>أيام المباريات</td><td>بعد نهاية المباراة</td></tr>
+            <tr><td>الجمعة والسبت</td><td>إجازة</td></tr>
+        </table>
+
+        <h3>أرسل لنا رسالة</h3>
+        <form name="contactForm" action="contact.html" method="get" onsubmit="return validateContact()">
+            <fieldset>
+                <legend>نموذج التواصل والاقتراحات</legend>
+
+                <label for="cname">الاسم</label>
+                <input type="text" id="cname" name="name" maxlength="40" required>
+
+                <label for="cemail">البريد الإلكتروني</label>
+                <input type="email" id="cemail" name="email" required>
+
+                <label for="subject">الموضوع</label>
+                <select id="subject" name="subject" required>
+                    <option value="">-- اختر الموضوع --</option>
+                    <option value="membership">رابطة المشجعين</option>
+                    <option value="news">اقتراح خبر</option>
+                    <option value="feedback">ملاحظات على الموقع</option>
+                    <option value="other">أخرى</option>
+                </select>
+
+                <label>كيف عرفت عنا؟</label>
+                <input type="radio" id="f1" name="found" value="friend">
+                <label for="f1" class="inline-label">صديق</label>
+                <input type="radio" id="f2" name="found" value="social">
+                <label for="f2" class="inline-label">مواقع التواصل</label>
+                <input type="radio" id="f3" name="found" value="search">
+                <label for="f3" class="inline-label">محرك البحث</label>
+
+                <label for="message">الرسالة</label>
+                <textarea id="message" name="message" rows="5" maxlength="500" required></textarea>
+
+                <input type="checkbox" id="copy" name="copy">
+                <label for="copy" class="inline-label">أرسل لي نسخة</label>
+            </fieldset>
+
+            <p id="contactError" class="error"></p>
+
+            <input type="submit" class="btn" value="إرسال">
+            <input type="reset" class="btn btn-reset" value="مسح">
+        </form>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>

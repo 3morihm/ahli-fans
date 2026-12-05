@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>النتائج المباشرة - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html">المباريات</a>
+        <a href="scores.html" class="active">النتائج المباشرة</a>
+        <a href="standings.html">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html">سجّل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="contact.html">اتصل بنا</a>
+    </div>
+
+    <div class="content">
+        <h2 class="fade-in">مركز النتائج المباشرة</h2>
+        <p>اضغط <b>ابدأ المباراة المباشرة</b> لمتابعة محاكاة ديربي جدة. النتيجة تتحدث تلقائياً باستخدام الجافاسكربت.</p>
+
+        <div class="scoreboard">
+            <p><span class="live" id="liveTag">مباشر</span></p>
+            <h3 style="color:white;">الأهلي &nbsp; ضد &nbsp; الاتحاد</h3>
+            <div class="score" id="score" dir="ltr">1 - 0</div>
+            <p>الدقيقة: <b id="minute">63'</b></p>
+            <input type="button" class="btn" value="ابدأ المباراة المباشرة" onclick="startLiveMatch(); this.disabled=true;">
+        </div>
+
+        <h3>أحداث المباراة</h3>
+        <ul id="events">
+            <li>الدقيقة 23: هدف للأهلي!</li>
+            <li>الدقيقة 41: بطاقة صفراء للاتحاد</li>
+            <li>الدقيقة 45: نهاية الشوط الأول: الأهلي 1 - 0 الاتحاد</li>
+        </ul>
+
+        <h2>نتائج مباريات الجولة</h2>
+        <table>
+            <caption>جدول النتائج المباشرة - الجولة 14 (محاكاة)</caption>
+            <tr>
+                <th>الحالة</th><th>صاحب الأرض</th><th>النتيجة</th><th>الضيف</th>
+            </tr>
+            <tr><td><span class="live">مباشر</span></td><td>الأهلي</td><td><b>1 - 0</b></td><td>الاتحاد</td></tr>
+            <tr><td><span class="live">مباشر</span></td><td>الهلال</td><td><b>2 - 2</b></td><td>القادسية</td></tr>
+            <tr><td>انتهت</td><td>النصر</td><td><b>3 - 1</b></td><td>الشباب</td></tr>
+            <tr><td>انتهت</td><td>الاتفاق</td><td><b>0 - 1</b></td><td>التعاون</td></tr>
+            <tr><td>9:00 م</td><td>الفتح</td><td>-</td><td>الخليج</td></tr>
+        </table>
+
+        <h3>إحصائيات المباراة (الأهلي ضد الاتحاد)</h3>
+        <table>
+            <tr><th>الأهلي</th><th>الإحصائية</th><th>الاتحاد</th></tr>
+            <tr><td>55%</td><td>الاستحواذ</td><td>45%</td></tr>
+            <tr><td>9</td><td>التسديدات</td><td>7</td></tr>
+            <tr><td>4</td><td>على المرمى</td><td>2</td></tr>
+            <tr><td>5</td><td>الركنيات</td><td>3</td></tr>
+            <tr><td>1</td><td>البطاقات الصفراء</td><td>2</td></tr>
+        </table>
+        <p><a href="standings.html">شاهد جدول ترتيب الدوري كاملاً &laquo;</a></p>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>

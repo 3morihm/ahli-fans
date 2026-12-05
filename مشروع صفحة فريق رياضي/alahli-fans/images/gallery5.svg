@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300"><rect width="400" height="300" fill="#16a085"/>
+<circle cx="80" cy="70" r="45" fill="white" opacity="0.25"/>
+<circle cx="330" cy="240" r="70" fill="white" opacity="0.15"/>
+<text x="200" y="135" font-size="28" fill="white" text-anchor="middle">&#9917;</text>
+<text x="200" y="185" font-family="Tahoma" font-size="34" font-weight="bold" fill="white" text-anchor="middle">الناشئين</text></svg>

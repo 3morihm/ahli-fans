@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>معرض الصور - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html">المباريات</a>
+        <a href="scores.html">النتائج المباشرة</a>
+        <a href="standings.html">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html" class="active">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html">سجّل معنا</a>
+        <a href="login.html">تسجيل الدخول</a>
+        <a href="contact.html">اتصل بنا</a>
+    </div>
+
+    <div class="content">
+        <h2 class="fade-in">معرض الصور</h2>
+        <p>مرّر الماوس على أي صورة لتظهر معلوماتها. الصور فيها حركة (CSS animation) عند التمرير.</p>
+
+        <p id="caption" style="font-weight:bold; color:#0b6e3a; min-height:25px;">وصف الصورة يظهر هنا...</p>
+
+        <div class="gallery">
+            <img src="images/gallery1.svg" alt="يوم المباراة"        onmouseover="showCaption('يوم المباراة: جماهير الأهلي تملأ الجوهرة')">
+            <img src="images/gallery2.svg" alt="فرحة الهدف"          onmouseover="showCaption('فرحة هدف في ديربي جدة')">
+            <img src="images/gallery3.svg" alt="التمارين"            onmouseover="showCaption('تمرين الفريق الصباحي')">
+            <img src="images/gallery4.svg" alt="كأس آسيا"               onmouseover="showCaption('كأس دوري أبطال آسيا للنخبة 2025')">
+            <img src="images/gallery5.svg" alt="أكاديمية الناشئين"   onmouseover="showCaption('فريق الناشئين في الأهلي')">
+            <img src="images/gallery6.svg" alt="يوم المشجعين"        onmouseover="showCaption('الجماهير تلتقي باللاعبين في يوم المشجعين')">
+        </div>
+
+        <h2>ألبومات الصور</h2>
+        <ol type="A">
+            <li>مباريات الموسم</li>
+            <li>المعسكر الإعدادي للفريق</li>
+            <li>التتويج الآسيوي 2025</li>
+            <li>فعاليات الجماهير</li>
+        </ol>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>

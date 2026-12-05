@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول - جماهير النادي الأهلي</title>
+    <link rel="stylesheet" type="text/css" href="css/style.css">
+    <script src="js/script.js" type="text/javascript"></script>
+</head>
+<body>
+
+    <!-- الترويسة (Header) -->
+    <div class="header">
+        <img src="images/ahli-logo.png" alt="شعار النادي الأهلي" onerror="this.onerror=null; this.src='images/logo.svg'">
+        <h1>جماهير النادي الأهلي</h1>
+        <p>صفحة المشجعين - أخضر وأبيض في القلب</p>
+    </div>
+
+    <!-- قائمة التنقل (نفسها في كل الصفحات) -->
+    <div class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="about.html">عن النادي</a>
+        <a href="roster.html">اللاعبين</a>
+        <a href="trophies.html">البطولات</a>
+        <a href="schedule.html">المباريات</a>
+        <a href="scores.html">النتائج المباشرة</a>
+        <a href="standings.html">الترتيب</a>
+        <a href="news.html">الأخبار</a>
+        <a href="gallery.html">الصور</a>
+        <a href="media.html">الفيديو والصوت</a>
+        <a href="register.html">سجّل معنا</a>
+        <a href="login.html" class="active">تسجيل الدخول</a>
+        <a href="contact.html">اتصل بنا</a>
+    </div>
+
+    <div class="content">
+        <h2 class="fade-in">تسجيل دخول المشجعين</h2>
+        <p>سجّل الدخول إلى حسابك في رابطة مشجعي الأهلي.</p>
+
+        <form name="loginForm" action="index.html" method="post" onsubmit="return validateLogin()">
+            <fieldset>
+                <legend>بيانات الدخول</legend>
+
+                <label for="username">اسم المستخدم</label>
+                <input type="text" id="username" name="username" placeholder="من 4 إلى 15 حرف إنجليزي أو رقم" maxlength="15">
+
+                <label for="password">كلمة المرور</label>
+                <input type="password" id="password" name="password" placeholder="6 خانات على الأقل">
+
+                <br>
+                <input type="checkbox" id="remember" name="remember">
+                <label for="remember" class="inline-label">تذكرني</label>
+            </fieldset>
+
+            <p id="loginError" class="error"></p>
+
+            <input type="submit" class="btn" value="دخول">
+            <input type="reset" class="btn btn-reset" value="مسح">
+        </form>
+
+        <h3>شروط الدخول</h3>
+        <ul>
+            <li>اسم المستخدم: من 4 إلى 15 حرف إنجليزي أو رقم، بدون مسافات.</li>
+            <li>كلمة المرور: 6 خانات على الأقل.</li>
+        </ul>
+
+        <p>لست عضواً؟ <a href="register.html">سجّل كمشجع</a></p>
+    </div>
+
+    <!-- التذييل (Footer) -->
+    <div class="footer">
+        <p>&copy; 2026 موقع جماهير الأهلي - مشروع مقرر تقنيات الويب ITEC 342 | <a href="contact.html">اتصل بنا</a></p>
+        <p><small>موقع جماهيري لمشروع جامعي وليس الموقع الرسمي للنادي الأهلي. المواعيد والنتائج والترتيب بيانات تجريبية لأغراض تعليمية.</small></p>
+    </div>
+
+</body>
+</html>
